@@ -47,3 +47,4 @@ Enter temperature in Celsius: 25
 🤝 Contributing
 
 Feel free to fork this project and submit pull requests if you would like to add more features, such as Kelvin conversion or a Graphical User Interface (GUI)! 💡
+
